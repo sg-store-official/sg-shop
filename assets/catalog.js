@@ -418,7 +418,7 @@ window.SG_SHOP = {
       "art": "assets/art/growth.webp",
       "unit": "",
       "accent": "#FFB020",
-      "badge": "ID شحن",
+      "badge": "حزم ازدهار ID",
       "tagline": "حزم ازدهار وجواهر ببجي",
       "idLabel": "رقم الـ ID في ببجي العالمية",
       "idKind": "digits",
@@ -444,7 +444,7 @@ window.SG_SHOP = {
         {
           "id": "qr-3",
           "title": "حزمة الازدهار 3 (ID)",
-          "reward": "\u2066300 UC\u2069 + 79 جوهرة 🌟",
+          "reward": "\u2066300 UC\u2069 + 79 كريستال 💎",
           "price": 280,
           "requiresId": true,
           "repeatable": false,
