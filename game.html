@@ -9,15 +9,15 @@
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
 <meta http-equiv="Pragma" content="no-cache" />
 <meta http-equiv="Expires" content="0" />
-<meta name="sg-build" content="2026-12-21.17" />
+<meta name="sg-build" content="2026-12-21.25" />
 <meta property="og:title" content="SG STORE" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="SG STORE" />
 <meta property="og:image" content="https://sg-store-official.github.io/sg-shop/og-image.png" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:image" content="https://sg-store-official.github.io/sg-shop/og-image.png" />
-<link rel="manifest" href="manifest.webmanifest?v=17" />
-<link rel="stylesheet" href="assets/site.css?v=17" />
+<link rel="manifest" href="manifest.webmanifest?v=25" />
+<link rel="stylesheet" href="assets/site.css?v=25" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -154,13 +154,13 @@
     </div>
     <div class="field" id="idField">
       <label for="playerId" id="idLabel">رقم الـ ID في اللعبة</label>
-      <input id="playerId" type="text" inputmode="numeric" autocomplete="off" placeholder="مثال: 5123456789" />
+      <input id="playerId" type="tel" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="مثال: 5123456789" />
       <div class="err hidden" id="idErr"></div>
       <div class="help" id="idHelp">اتأكد من رقم الـ ID بتاعك جوه اللعبة واكتبه صح.</div>
     </div>
     <div class="field" style="margin-top:12px">
       <label for="customerWa">رقم واتسابك (اختياري)</label>
-      <input id="customerWa" type="tel" inputmode="tel" autocomplete="off" placeholder="مثال: 01012345678" />
+      <input id="customerWa" type="tel" inputmode="numeric" pattern="[0-9]*" autocomplete="off" placeholder="مثال: 01012345678" />
       <div class="err hidden" id="waErr"></div>
       <div class="help">لو حبينا نكلمك على حاجة في الطلب.</div>
     </div>
@@ -241,8 +241,8 @@
 
 <div class="toast hidden" id="toast"></div>
 
-<script src="assets/catalog.js?v=17"></script>
-<script src="assets/order.js?v=17"></script>
-<script src="assets/product.js?v=17"></script>
+<script src="assets/catalog.js?v=25"></script>
+<script src="assets/order.js?v=25"></script>
+<script src="assets/product.js?v=25"></script>
 </body>
 </html>
