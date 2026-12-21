@@ -86,9 +86,13 @@ window.SG = (function () {
   }
 
   function checkPhone(raw) {
-    var digits = normalizeDigits(raw);
-    if (!/^01[0-9]{9}$/.test(digits)) return { ok: false, message: 'رقم الواتساب لازم 11 رقم ويبدأ بـ 01.' };
-    return { ok: true, value: digits };
+    // يقبل أي رقم دولي: + اختيارية، مسافات وشرطات، من 7 لـ 15 رقم.
+    var cleaned = normalizeDigits(String(raw == null ? '' : raw)).replace(/[\s\-().\u2010-\u2015]/g, '');
+    if (!cleaned) return { ok: false, message: 'اكتب رقم الواتساب بتاعك الأول.' };
+    if (!/^\+?[0-9]+$/.test(cleaned)) return { ok: false, message: 'رقم الواتساب لازم أرقام بس (ممكن يبدأ بـ +). اكتبه تاني من غير حروف.' };
+    var digits = cleaned.replace(/[^0-9]/g, '');
+    if (digits.length < 7 || digits.length > 15) return { ok: false, message: 'رقم الواتساب لازم من 7 لـ 15 رقم — اكتبه بالكود الدولي، مثال: +213672943644.' };
+    return { ok: true, value: cleaned };
   }
 
   function nowText() {
