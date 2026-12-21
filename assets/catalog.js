@@ -428,7 +428,7 @@ window.SG_SHOP = {
           "title": "حزمة الازدهار 1 (ID)",
           "reward": "\u2066170 UC\u2069 + 900 عملة 💵",
           "price": 80,
-          "requiresId": false,
+          "requiresId": true,
           "repeatable": false,
           "badge": "ID شحن"
         },
@@ -437,7 +437,7 @@ window.SG_SHOP = {
           "title": "حزمة الازدهار 2 (ID)",
           "reward": "\u2066180 UC\u2069 + 9 ماتريال 📜",
           "price": 180,
-          "requiresId": false,
+          "requiresId": true,
           "repeatable": false,
           "badge": "ID شحن"
         },
@@ -446,7 +446,7 @@ window.SG_SHOP = {
           "title": "حزمة الازدهار 3 (ID)",
           "reward": "\u2066300 UC\u2069 + 79 جوهرة 🌟",
           "price": 280,
-          "requiresId": false,
+          "requiresId": true,
           "repeatable": false,
           "badge": "ID شحن"
         },
