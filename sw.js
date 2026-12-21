@@ -1,6 +1,7 @@
 /* SG STORE shop — service worker for /sg-shop/ only.
    Scope is /sg-shop/, so it never touches the main site at the domain root. */
-const CACHE = 'sg-shop-v14';
+const CACHE = 'sg-shop-v15';
+const BUILD = '2026-12-21.15';
 const SHELL = [
   './', './index.html', './game.html', './sell.html',
   './assets/site.css', './assets/catalog.js', './assets/order.js',
@@ -24,6 +25,10 @@ self.addEventListener('activate', (event) => {
   );
 });
 
+self.addEventListener('message', (event) => {
+  if (event.data === 'sg-skip-waiting') self.skipWaiting();
+});
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (req.method !== 'GET') return;
@@ -31,11 +36,15 @@ self.addEventListener('fetch', (event) => {
   if (url.origin !== self.location.origin) return;
   if (url.pathname.indexOf('/sg-shop/') !== 0) return;
 
+  // cache: 'no-store' bypasses the browser's HTTP cache as well, so a copy
+  // stored before a release can never be served instead of the new one.
   event.respondWith(
-    fetch(req)
+    fetch(req, { cache: 'no-store' })
       .then((res) => {
-        const copy = res.clone();
-        caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
+        if (res && res.ok) {
+          const copy = res.clone();
+          caches.open(CACHE).then((c) => c.put(req, copy)).catch(() => {});
+        }
         return res;
       })
       .catch(() => caches.match(req).then((hit) => hit || caches.match('./index.html')))

@@ -292,6 +292,20 @@ window.SG = (function () {
 /* The shop installs as its own app: this worker only ever controls /sg-shop/. */
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () {
-    try { navigator.serviceWorker.register('sw.js', { scope: './' }).catch(function () {}); } catch (e) {}
+    try {
+      navigator.serviceWorker.register('sw.js?v=15', { scope: './' }).then(function (reg) {
+        try { reg.update(); } catch (e) {}
+      }).catch(function () {});
+    } catch (e) {}
+    // A new build takes over on the next load instead of waiting for the old tab to close.
+    var reloading = false;
+    navigator.serviceWorker.addEventListener('controllerchange', function () {
+      if (reloading) return;
+      try { if (sessionStorage.getItem('sgSwReloaded') === '1') return; } catch (e) {}
+      reloading = true;
+      try { sessionStorage.setItem('sgSwReloaded', '1'); } catch (e) {}
+      location.reload();
+    });
+    setTimeout(function () { try { sessionStorage.removeItem('sgSwReloaded'); } catch (e) {} }, 4000);
   });
 }
