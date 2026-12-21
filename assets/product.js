@@ -208,10 +208,6 @@
   function renderDone(stateName, summary, fields) {
     var ok = stateName !== 'fail';
     var box = $('doneBox');
-    var rows = summary.map(function (r) {
-      return '<div><span>' + r[0] + '</span><span>' + r[1] + '</span></div>';
-    }).join('');
-
     var tgLink = 'https://t.me/' + S.TELEGRAM_HANDLE.replace('@', '');
     var orderText = 'السلام عليكم SG STORE 👋\nده طلب شحن:\n• اللعبة: ' + fields.game + '\n• الباقة: ' + fields.pkg +
       '\n• الإجمالي: ' + fields.price + '\n• الـ ID: ' + (fields.playerId || '-') + '\n• هبعت صورة التحويل 📸';
@@ -219,11 +215,10 @@
     box.innerHTML =
       '<div class="done' + (ok ? '' : ' warn') + '">' +
       '<h3 class="done-h">' + S.icon(ok ? 'check' : 'warn', 20, ok ? '#22C55E' : '#FFB020') +
-      '<span>' + (ok ? 'طلبك وصل' : 'الطلب اتبعت من غير الصورة') + '</span></h3>' +
+      '<span>' + (ok ? 'طلبك اتبعت' : 'الطلب اتبعت من غير الصورة') + '</span></h3>' +
       '<p>' + (ok
-        ? 'الطلب اتبعت على تيليجرام مع صورة التحويل. بنشحن أول ما نتأكد إن التحويل وصل.'
+        ? 'وصلنا على تيليجرام مع صورة التحويل، والشحن يبدأ أول ما نتأكد إن التحويل وصل.'
         : 'الطلب وصلنا بس صورة التحويل مقدرتش تترفع. ابعتها على تيليجرام ' + S.TELEGRAM_HANDLE + ' في نفس المحادثة.') + '</p>' +
-      '<div class="sum">' + rows + '</div>' +
       '<div class="acts">' +
       '<a class="btn ghost" style="display:flex;align-items:center;justify-content:center" href="' + tgLink + '" target="_blank" rel="noopener">افتح تيليجرام</a>' +
       '<button type="button" id="copyOrderBtn" class="btn" style="background:rgba(255,255,255,.08);color:#fff;box-shadow:none">نسخ الطلب</button>' +

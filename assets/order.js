@@ -293,7 +293,7 @@ window.SG = (function () {
 if ('serviceWorker' in navigator) {
   window.addEventListener('load', function () {
     try {
-      navigator.serviceWorker.register('sw.js?v=21', { scope: './' }).then(function (reg) {
+      navigator.serviceWorker.register('sw.js?v=22', { scope: './' }).then(function (reg) {
         try { reg.update(); } catch (e) {}
       }).catch(function () {});
     } catch (e) {}

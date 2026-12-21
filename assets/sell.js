@@ -71,7 +71,7 @@
         $('targetHelp').textContent = 'هنبعت الشدات على الـ ID ده.';
       } else {
         $('targetLabel').textContent = 'رقم الكاش (فودافون كاش)';
-        $('target').placeholder = '01xxxxxxxxx';
+        $('target').placeholder = 'مثال: 01012345678';
         $('targetHelp').textContent = 'رقم المحفظة اللي هنحوّل عليه.';
       }
       $('targetErr').classList.add('hidden');
@@ -116,12 +116,8 @@
     }, function (st) {
       if (st === 'sending') return;
       var box = $('doneBox');
-      box.innerHTML = '<div class="done"><h3 class="done-h">' + S.icon('check', 20, '#22C55E') + '<span>وصلنا طلب البيع</span></h3>' +
+      box.innerHTML = '<div class="done"><h3 class="done-h">' + S.icon('check', 20, '#22C55E') + '<span>طلبك اتبعت</span></h3>' +
         '<p>بنراجع الحساب والبند وبنكلمك على واتساب على الرقم اللي كتبته.</p>' +
-        '<div class="sum"><div><span>البند</span><span>' + state.item.title + '</span></div>' +
-        '<div><span>الكمية</span><span>' + state.qty + '</span></div>' +
-        '<div><span>المقابل</span><span>' + totalText + '</span></div>' +
-        '<div><span>الاستلام</span><span>' + (state.method === 'uc' ? 'شدات UC' : 'كاش') + '</span></div></div>' +
         '<div class="acts"><a class="btn" style="background:rgba(255,255,255,.08);color:#fff;box-shadow:none" href="index.html">ارجع للمتجر</a></div></div>';
       $('submitBtn').textContent = 'تم إرسال الطلب ✓';
       box.scrollIntoView({ behavior: 'smooth', block: 'start' });
