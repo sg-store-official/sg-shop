@@ -1,6 +1,6 @@
 /* SG STORE shop — service worker for /sg-shop/ only.
    Scope is /sg-shop/, so it never touches the main site at the domain root. */
-const CACHE = 'sg-shop-v2';
+const CACHE = 'sg-shop-v3';
 const SHELL = [
   './', './index.html', './game.html', './sell.html',
   './assets/site.css', './assets/catalog.js', './assets/order.js',

@@ -68,11 +68,29 @@
     return 'background: linear-gradient(145deg, ' + accent + '38, #0E1220 68%);';
   }
 
+  var TILE_ORDER = ['pubg', 'growth', 'sell', 'freefire', 'fifa', 'pes'];
+
   function renderTiles() {
     var box = document.getElementById('gameTiles');
-    shop.games.filter(function (g) { return g.id !== 'growth'; }).forEach(function (g) {
+    TILE_ORDER.forEach(function (id) {
       var a = document.createElement('a');
       a.className = 'tile';
+
+      if (id === 'sell') {
+        a.href = 'sell.html';
+        a.innerHTML =
+          '<div class="tile-art">' +
+          '<span class="ribbon green">بيع شعبية</span>' +
+          '<img class="tile-img" src="assets/art/sell.webp" alt="بيع شعبية وجحفلة" width="256" height="256" loading="lazy" decoding="async" /></div>' +
+          '<div class="tile-body"><div class="tile-name">بيع شعبية</div>' +
+          '<div class="tile-sub">كاش أو UC</div>' +
+          '<div class="tile-from">بيع الآن</div></div>';
+        box.appendChild(a);
+        return;
+      }
+
+      var g = S.gameById(id);
+      if (!g) return;
       a.href = 'game.html?g=' + g.id;
       a.innerHTML =
         '<div class="tile-art" style="' + artStyle(g.accent) + '">' +
@@ -141,7 +159,6 @@
   renderBanners();
   renderTiles();
   renderDeals();
-  renderExtras();
   tickCountdown();
   setInterval(tickCountdown, 30000);
 })();
