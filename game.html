@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>SG STORE | شحن اللعبة</title>
+<meta name="description" content="اختار الباقة، اكتب رقم الـ ID، وحوّل على فودافون كاش — والشحن يبدأ أول ما نتأكد إن التحويل وصل." />
+<meta name="theme-color" content="#07080C" />
+<meta property="og:title" content="SG STORE" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="SG STORE" />
+<meta property="og:image" content="https://sg-store-official.github.io/sg-shop/og-image.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://sg-store-official.github.io/sg-shop/og-image.png" />
+<link rel="icon" href="icons/icon-192.png" />
+<link rel="apple-touch-icon" href="icons/icon-192.png" />
+<link rel="manifest" href="manifest.webmanifest" />
+<link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+
+<header class="appbar">
+  <div class="appbar-in">
+    <a href="index.html" class="back-btn" aria-label="رجوع">←</a>
+    <div class="brand">
+      <div class="brand-top">
+        <span class="brand-name">SG STORE</span>
+        <span class="chip">OFFICIAL</span>
+      </div>
+      <span class="brand-sub">شحن فوري وآمن لجميع الألعاب</span>
+    </div>
+    <div class="appbar-actions">
+      <button type="button" class="icon-btn wa" onclick="SG.waInquiry()" aria-label="استفسار على واتساب">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.03 2C6.5 2 2.02 6.48 2.02 12c0 1.77.46 3.5 1.35 5.02L2 22l5.1-1.33A9.96 9.96 0 0 0 12.03 22C17.55 22 22 17.52 22 12S17.55 2 12.03 2zm5.8 14.1c-.24.68-1.4 1.3-1.95 1.38-.5.08-1.13.11-1.82-.11-.42-.14-.96-.31-1.65-.61-2.9-1.25-4.8-4.17-4.94-4.36-.15-.2-1.18-1.57-1.18-3 0-1.42.75-2.12 1.01-2.41.27-.29.58-.36.77-.36l.55.01c.18.01.42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.2-.15.31-.29.48l-.43.5c-.14.15-.29.31-.13.6.17.29.75 1.24 1.61 2 1.1.98 2.03 1.29 2.32 1.44.29.14.46.12.63-.07.17-.2.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.15.48.22.55.34.07.12.07.7-.17 1.38z"/></svg>
+        <span>استفسار</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="prod-head">
+    <div class="prod-art" id="prodArt">🪂</div>
+    <div class="grow">
+      <div class="prod-title" id="prodTitle">شحن اللعبة</div>
+      <div class="prod-meta" id="prodMeta">اختار الباقة اللي تناسبك</div>
+    </div>
+  </div>
+
+  <!-- 1: player details -->
+  <section class="step" id="stepId">
+    <div class="step-head">
+      <span class="step-num">1</span>
+      <h2>تفاصيل المستخدم</h2>
+    </div>
+    <div class="field" id="idField">
+      <label for="playerId" id="idLabel">رقم الـ ID في اللعبة</label>
+      <input id="playerId" type="text" inputmode="numeric" autocomplete="off" placeholder="مثال: 5123456789" />
+      <div class="err hidden" id="idErr"></div>
+      <div class="help" id="idHelp">اتأكد من رقم الـ ID بتاعك جوه اللعبة واكتبه صح.</div>
+    </div>
+    <div class="field" style="margin-top:12px">
+      <label for="customerWa">رقم واتسابك (اختياري)</label>
+      <input id="customerWa" type="tel" inputmode="tel" autocomplete="off" placeholder="01xxxxxxxxx" />
+      <div class="err hidden" id="waErr"></div>
+      <div class="help">لو حبينا نكلمك على حاجة في الطلب.</div>
+    </div>
+  </section>
+
+  <!-- 2: package -->
+  <section class="step" id="stepPkg">
+    <div class="step-head">
+      <span class="step-num">2</span>
+      <h2>اختار الباقة</h2>
+      <span class="hint" id="pkgCount"></span>
+    </div>
+    <div class="bundles" id="bundles"></div>
+    <div class="err hidden" id="pkgErr" style="margin-top:8px">اختار باقة الأول عشان تكمل.</div>
+    <p class="help" id="bonusNote" style="margin-top:10px"></p>
+  </section>
+
+  <!-- 3: payment -->
+  <section class="step" id="stepPay">
+    <div class="step-head">
+      <span class="step-num">3</span>
+      <h2>الدفع</h2>
+      <span class="hint">فودافون كاش</span>
+    </div>
+
+    <div class="pay">
+      <span class="dot"></span>
+      <div><b>فودافون كاش</b><small>حوّل مبلغ الطلب على الرقم اللي تحت</small></div>
+    </div>
+
+    <div class="wallet">
+      <div class="wallet-top">
+        <div>
+          <div class="wallet-label">رقم محفظة فودافون كاش</div>
+          <div class="wallet-num ltr num">01033511989</div>
+        </div>
+        <button type="button" class="copy" onclick="SG.copy(SG.PAYMENT_NUMBER,'تم نسخ رقم فودافون كاش')">نسخ الرقم</button>
+      </div>
+      <div class="ussd">
+        <div class="ussd-label">كود التحويل السريع (بمبلغ الطلب)</div>
+        <span class="ussd-code ltr num" id="ussdCode">*9*7*01033511989*65#</span>
+        <a class="ussd-call" id="ussdCall" href="tel:*9*7*01033511989*65%23"><svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path d="M6.6 3.4h3l1.4 3.6-2 1.4a11 11 0 0 0 5.2 5.2l1.4-2 3.6 1.4v3a2 2 0 0 1-2.2 2A16.4 16.4 0 0 1 4.6 5.6a2 2 0 0 1 2-2.2z" fill="currentColor"/></svg><span>اطلب كود التحويل</span></a>
+      </div>
+    </div>
+
+    <div class="field" style="margin-top:12px" id="shotField">
+      <label>صورة التحويل</label>
+      <label class="upload" id="uploadBox">
+        <input type="file" id="shotInput" accept="image/*" />
+        <div class="up-ic"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 8.4h2.6l1.4-2.2h8l1.4 2.2H20a1.6 1.6 0 0 1 1.6 1.6v7.6A1.6 1.6 0 0 1 20 19.2H4a1.6 1.6 0 0 1-1.6-1.6v-7.6A1.6 1.6 0 0 1 4 8.4z" fill="none" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="13.6" r="3.2" fill="none" stroke="currentColor" stroke-width="1.7"/></svg></div>
+        <div class="up-t" id="upTitle">ارفع صورة التحويل</div>
+        <div class="up-s" id="upSub">صورة واحدة، أقل من 10 ميجا</div>
+      </label>
+      <div class="err hidden" id="shotErr"></div>
+    </div>
+
+    <button type="button" class="btn" id="submitBtn" style="margin-top:12px">اطلب الآن</button>
+    <p class="btn-note">اطلب الآن يبعت الطلب على طول. واتساب للاستفسار بس.</p>
+  </section>
+
+  <div id="doneBox"></div>
+
+  <footer class="foot">
+    <div class="frow"><span>فودافون كاش</span><span class="ltr num" style="color:#fff;font-weight:900">01033511989</span></div>
+    <div class="frow"><span>واتساب للاستفسار</span><span class="ltr num">01507807760</span></div>
+    <div class="frow"><span>تيليجرام</span><span class="ltr">@SG_STORE_1</span></div>
+    <p class="fine">الشحن بالـ ID فقط. الزيادة الإضافية (+) بتتستلم من داخل اللعبة من حدث هدايا الشراء وقت ما يكون شغال. بنشحن أول ما نتأكد إن تحويل فودافون كاش وصل.</p>
+  </footer>
+</main>
+
+<div class="stickybar" id="stickyBar">
+  <div class="stickybar-in">
+    <div class="total"><small>الإجمالي</small><b id="totalText">—</b></div>
+    <button type="button" class="btn" id="barBtn">اختار باقة</button>
+  </div>
+</div>
+
+<div class="toast hidden" id="toast"></div>
+
+<script src="assets/catalog.js"></script>
+<script src="assets/order.js"></script>
+<script src="assets/product.js"></script>
+</body>
+</html>
