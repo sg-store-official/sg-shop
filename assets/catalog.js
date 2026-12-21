@@ -418,7 +418,7 @@ window.SG_SHOP = {
       "art": "assets/art/growth.webp",
       "unit": "",
       "accent": "#FFB020",
-      "badge": "شحن QR",
+      "badge": "ID شحن",
       "tagline": "حزم ازدهار وجواهر ببجي",
       "idLabel": "رقم الـ ID في ببجي العالمية",
       "idKind": "digits",
