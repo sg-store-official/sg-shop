@@ -16,7 +16,7 @@
   $('prodMeta').textContent = game.en + ' • ' + game.tagline;
   $('idLabel').textContent = game.idLabel;
   if (game.id === 'growth') {
-    $('idHelp').textContent = 'الـ ID مطلوب في باقات الجواهر، ومش مطلوب في حزم الـ QR.';
+    $('idHelp').textContent = 'الـ ID مطلوب في باقات الجواهر، ومش مطلوب في حزم الـ ID.';
     $('playerId').placeholder = 'مثال: 5123456789';
   }
   $('pkgCount').textContent = game.packages.length + ' باقة';

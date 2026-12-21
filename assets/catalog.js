@@ -413,7 +413,7 @@ window.SG_SHOP = {
     {
       "id": "growth",
       "name": "حزم الازدهار والجواهر",
-      "en": "PUBG QR & Gems",
+      "en": "PUBG ID & Gems",
       "emoji": "🌟",
       "art": "assets/art/growth.webp",
       "unit": "",
@@ -425,30 +425,30 @@ window.SG_SHOP = {
       "packages": [
         {
           "id": "qr-1",
-          "title": "حزمة الازدهار 1 (QR)",
+          "title": "حزمة الازدهار 1 (ID)",
           "reward": "\u2066170 UC\u2069 + 900 عملة 💵",
           "price": 80,
           "requiresId": false,
           "repeatable": false,
-          "badge": "QR شحن"
+          "badge": "ID شحن"
         },
         {
           "id": "qr-2",
-          "title": "حزمة الازدهار 2 (QR)",
-          "reward": "\u2066180 UC\u2069 + 9 جواهر 🌟",
+          "title": "حزمة الازدهار 2 (ID)",
+          "reward": "\u2066180 UC\u2069 + 9 ماتريال 📜",
           "price": 180,
           "requiresId": false,
           "repeatable": false,
-          "badge": "QR شحن"
+          "badge": "ID شحن"
         },
         {
           "id": "qr-3",
-          "title": "حزمة الازدهار 3 (QR)",
+          "title": "حزمة الازدهار 3 (ID)",
           "reward": "\u2066300 UC\u2069 + 79 جوهرة 🌟",
           "price": 280,
           "requiresId": false,
           "repeatable": false,
-          "badge": "QR شحن"
+          "badge": "ID شحن"
         },
         {
           "id": "gem-1",
