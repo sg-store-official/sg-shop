@@ -117,7 +117,7 @@
       if (st === 'sending') return;
       var box = $('doneBox');
       box.innerHTML = '<div class="done"><h3 class="done-h">' + S.icon('check', 20, '#22C55E') + '<span>طلبك اتبعت</span></h3>' +
-        '<p>بنراجع الحساب والبند وبنكلمك على واتساب على الرقم اللي كتبته.</p>' +
+        '<p>الطلب وصل ومعاه تفاصيل الحساب، وبنراجع الحساب والبند وبنكلمك على الرقم اللي كتبته.</p>' +
         '<div class="acts"><a class="btn" style="background:rgba(255,255,255,.08);color:#fff;box-shadow:none" href="index.html">ارجع للمتجر</a></div></div>';
       $('submitBtn').textContent = 'تم إرسال الطلب ✓';
       box.scrollIntoView({ behavior: 'smooth', block: 'start' });

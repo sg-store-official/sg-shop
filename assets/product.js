@@ -208,25 +208,16 @@
   function renderDone(stateName, summary, fields) {
     var ok = stateName !== 'fail';
     var box = $('doneBox');
-    var tgLink = 'https://t.me/' + S.TELEGRAM_HANDLE.replace('@', '');
-    var orderText = 'السلام عليكم SG STORE 👋\nده طلب شحن:\n• اللعبة: ' + fields.game + '\n• الباقة: ' + fields.pkg +
-      '\n• الإجمالي: ' + fields.price + '\n• الـ ID: ' + (fields.playerId || '-') + '\n• هبعت صورة التحويل 📸';
-
     box.innerHTML =
       '<div class="done' + (ok ? '' : ' warn') + '">' +
       '<h3 class="done-h">' + S.icon(ok ? 'check' : 'warn', 20, ok ? '#22C55E' : '#FFB020') +
       '<span>' + (ok ? 'طلبك اتبعت' : 'الطلب اتبعت من غير الصورة') + '</span></h3>' +
       '<p>' + (ok
-        ? 'وصلنا على تيليجرام مع صورة التحويل، والشحن يبدأ أول ما نتأكد إن التحويل وصل.'
-        : 'الطلب وصلنا بس صورة التحويل مقدرتش تترفع. ابعتها على تيليجرام ' + S.TELEGRAM_HANDLE + ' في نفس المحادثة.') + '</p>' +
+        ? 'الطلب وصل ومعاه صورة التحويل، والشحن يبدأ أول ما نتأكد إن التحويل وصل.'
+        : 'الطلب وصلنا بس صورة التحويل مقدرتش تترفع — ابعت الصورة تاني عشان نبدأ الشحن.') + '</p>' +
       '<div class="acts">' +
-      '<a class="btn ghost" style="display:flex;align-items:center;justify-content:center" href="' + tgLink + '" target="_blank" rel="noopener">افتح تيليجرام</a>' +
-      '<button type="button" id="copyOrderBtn" class="btn" style="background:rgba(255,255,255,.08);color:#fff;box-shadow:none">نسخ الطلب</button>' +
       '<a class="btn" style="background:rgba(255,255,255,.08);color:#fff;box-shadow:none" href="index.html">ارجع للمتجر</a>' +
       '</div></div>';
-
-    var copyBtn = document.getElementById('copyOrderBtn');
-    if (copyBtn) copyBtn.addEventListener('click', function () { S.copy(orderText, 'تم نسخ الطلب ✅'); });
 
     if (stateName === 'sending') {
       $('submitBtn').textContent = '⏳ جاري إرسال الصورة...';
