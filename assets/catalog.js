@@ -182,10 +182,10 @@ window.SG_SHOP = {
       "en": "Free Fire",
       "emoji": "💎",
       "art": "assets/art/freefire.webp",
-      "unit": "جوهرة",
+      "unit": "كريستال",
       "accent": "#FF7A45",
       "badge": "",
-      "tagline": "جواهر فري فاير بالـ ID",
+      "tagline": "كريستال فري فاير بالـ ID",
       "idLabel": "رقم الـ ID في فري فاير",
       "idKind": "digits",
       "packages": [
@@ -412,14 +412,14 @@ window.SG_SHOP = {
     },
     {
       "id": "growth",
-      "name": "حزم الازدهار والجواهر",
+      "name": "حزم الازدهار والكريستال",
       "en": "PUBG ID & Gems",
       "emoji": "🌟",
       "art": "assets/art/growth.webp",
       "unit": "",
       "accent": "#FFB020",
       "badge": "حزم ازدهار ID",
-      "tagline": "حزم ازدهار وجواهر ببجي",
+      "tagline": "حزم ازدهار وكريستال ببجي",
       "idLabel": "رقم الـ ID في ببجي العالمية",
       "idKind": "digits",
       "packages": [
@@ -452,7 +452,7 @@ window.SG_SHOP = {
         },
         {
           "id": "gem-1",
-          "title": "جوهرة 🌟 (متاح التكرار)",
+          "title": "كريستال 🌟 (متاح التكرار)",
           "reward": "متاح 1 أو 2 في الأسبوع بس",
           "price": 180,
           "requiresId": true,

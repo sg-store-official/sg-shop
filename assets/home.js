@@ -143,8 +143,8 @@
       var a = document.createElement('a');
       a.className = 'row';
       a.href = 'game.html?g=growth';
-      a.innerHTML = '<span class="ic"><img class="row-img" src="' + (growth.art || '') + '" alt="حزم الازدهار والجواهر" width="256" height="256" loading="lazy" decoding="async" /></span><div class="grow"><b>حزم الازدهار والجواهر</b>' +
-        '<div class="tile-sub">حزم ID وجواهر ببجي</div></div>' +
+      a.innerHTML = '<span class="ic"><img class="row-img" src="' + (growth.art || '') + '" alt="حزم الازدهار والكريستال" width="256" height="256" loading="lazy" decoding="async" /></span><div class="grow"><b>حزم الازدهار والكريستال</b>' +
+        '<div class="tile-sub">حزم ID وكريستال ببجي</div></div>' +
         '<span class="val">من ' + S.money(minPrice(growth)) + '</span>';
       box.appendChild(a);
     }
