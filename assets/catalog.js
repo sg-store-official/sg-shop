@@ -182,10 +182,10 @@ window.SG_SHOP = {
       "en": "Free Fire",
       "emoji": "💎",
       "art": "assets/art/freefire.webp",
-      "unit": "كريستال",
+      "unit": "جوهرة",
       "accent": "#FF7A45",
       "badge": "",
-      "tagline": "كريستال فري فاير بالـ ID",
+      "tagline": "جواهر فري فاير بالـ ID",
       "idLabel": "رقم الـ ID في فري فاير",
       "idKind": "digits",
       "packages": [
@@ -452,7 +452,7 @@ window.SG_SHOP = {
         },
         {
           "id": "gem-1",
-          "title": "كريستال 🌟 (متاح التكرار)",
+          "title": "كريستال 💎 (متاح التكرار)",
           "reward": "متاح 1 أو 2 في الأسبوع بس",
           "price": 180,
           "requiresId": true,
