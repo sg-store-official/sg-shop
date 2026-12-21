@@ -427,3 +427,22 @@ button { font-family: inherit; cursor: pointer; }
 
 .deal-bonus { font-size: 10px; font-weight: 900; color: #FFD37A; background: var(--amber-soft);
   border: 1px solid rgba(255, 176, 32, .32); border-radius: 6px; padding: 0 5px; display: inline-block; margin-top: 3px; }
+
+/* ---------- inquiry sheet ---------- */
+.inq-sheet { position: fixed; inset: 0; z-index: 90; display: flex; align-items: flex-end; justify-content: center;
+  background: rgba(0, 0, 0, .8); backdrop-filter: blur(4px); }
+.inq-sheet.hidden { display: none; }
+.inq-card { width: 100%; max-width: 440px; background: var(--card); border: 1px solid rgba(34, 197, 94, .45);
+  border-radius: 22px 22px 0 0; padding: 16px; padding-bottom: calc(16px + env(safe-area-inset-bottom)); }
+@media (min-width: 640px) { .inq-sheet { align-items: center; } .inq-card { border-radius: 22px; } }
+.inq-head { display: flex; align-items: center; justify-content: space-between; padding-bottom: 12px;
+  border-bottom: 1px solid var(--line); margin-bottom: 12px; }
+.inq-head b { font-size: 15px; font-weight: 900; }
+.inq-x { width: 34px; height: 34px; border-radius: 10px; border: 0; background: rgba(255, 255, 255, .06);
+  color: #CBD5E1; font-weight: 900; }
+.inq-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 13px 14px;
+  border-radius: 14px; margin-bottom: 9px; font-size: 13.5px; font-weight: 900; }
+.inq-row.wa { background: rgba(34, 197, 94, .14); border: 1px solid rgba(34, 197, 94, .42); color: #6EE7A0; }
+.inq-row.tg { background: rgba(0, 212, 255, .12); border: 1px solid rgba(0, 212, 255, .4); color: var(--elec); }
+.inq-row .ltr { color: #fff; }
+.inq-note { font-size: 11px; font-weight: 700; color: var(--dim); text-align: center; margin-top: 4px; }

@@ -207,6 +207,34 @@ window.SG = (function () {
     window.open('https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(INQUIRY_TEXT), '_blank', 'noopener');
   }
 
+  function closeInquiry() {
+    var el = document.getElementById('inqSheet');
+    if (el) el.classList.add('hidden');
+  }
+
+  function openInquiry() {
+    var el = document.getElementById('inqSheet');
+    if (!el) {
+      el = document.createElement('div');
+      el.id = 'inqSheet';
+      el.className = 'inq-sheet';
+      el.innerHTML =
+        '<div class="inq-card" role="dialog" aria-modal="true" aria-label="استفسار">' +
+          '<div class="inq-head"><b>استفسار سريع</b>' +
+          '<button type="button" class="inq-x" aria-label="إغلاق">✕</button></div>' +
+          '<a class="inq-row wa" href="https://wa.me/' + WHATSAPP_NUMBER + '" target="_blank" rel="noopener">' +
+            '<span>واتساب</span><span class="ltr num">' + WHATSAPP_LOCAL + '</span></a>' +
+          '<a class="inq-row tg" href="https://t.me/' + TELEGRAM_HANDLE.replace('@', '') + '" target="_blank" rel="noopener">' +
+            '<span>تيليجرام</span><span class="ltr">' + TELEGRAM_HANDLE + '</span></a>' +
+          '<p class="inq-note">الاستفسار للأسئلة بس — الطلب بيتم من زرار اطلب الآن.</p>' +
+        '</div>';
+      document.body.appendChild(el);
+      el.addEventListener('click', function (e) { if (e.target === el) closeInquiry(); });
+      el.querySelector('.inq-x').addEventListener('click', closeInquiry);
+    }
+    el.classList.remove('hidden');
+  }
+
   function ussd(amount) {
     return '*9*7*' + PAYMENT_NUMBER + '*' + String(amount).replace(/[^0-9]/g, '') + '#';
   }
@@ -248,6 +276,8 @@ window.SG = (function () {
     toast: toast,
     copy: copy,
     waInquiry: waInquiry,
+    openInquiry: openInquiry,
+    closeInquiry: closeInquiry,
     ussd: ussd,
     bonusEvent: bonusEvent,
     bonusFor: bonusFor,

@@ -426,7 +426,7 @@ window.SG_SHOP = {
         {
           "id": "qr-1",
           "title": "حزمة الازدهار 1 (QR)",
-          "reward": "170 UC + 900 عملة 💵",
+          "reward": "\u2066170 UC\u2069 + 900 عملة 💵",
           "price": 80,
           "requiresId": false,
           "repeatable": false,
@@ -435,7 +435,7 @@ window.SG_SHOP = {
         {
           "id": "qr-2",
           "title": "حزمة الازدهار 2 (QR)",
-          "reward": "180 UC + 9 جواهر 🌟",
+          "reward": "\u2066180 UC\u2069 + 9 جواهر 🌟",
           "price": 180,
           "requiresId": false,
           "repeatable": false,
@@ -444,7 +444,7 @@ window.SG_SHOP = {
         {
           "id": "qr-3",
           "title": "حزمة الازدهار 3 (QR)",
-          "reward": "300 UC + 79 جوهرة 🌟",
+          "reward": "\u2066300 UC\u2069 + 79 جوهرة 🌟",
           "price": 280,
           "requiresId": false,
           "repeatable": false,
@@ -453,7 +453,7 @@ window.SG_SHOP = {
         {
           "id": "gem-1",
           "title": "جوهرة 🌟 (متاح التكرار)",
-          "reward": "تقدر تطلب أي كمية جواهر",
+          "reward": "متاح 1 أو 2 في الأسبوع بس",
           "price": 180,
           "requiresId": true,
           "repeatable": true,
