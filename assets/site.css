@@ -164,9 +164,10 @@ button { font-family: inherit; cursor: pointer; }
 }
 .tile:active { transform: scale(.99); }
 .tile-art {
-  position: relative; height: 96px; display: flex; align-items: center; justify-content: center;
+  position: relative; aspect-ratio: 1 / 1; display: block;
   font-size: 40px; overflow: hidden;
 }
+.tile-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
 .tile-art::after {
   content: ''; position: absolute; inset: 0;
   background: radial-gradient(120px 70px at 70% 20%, rgba(255, 255, 255, .18), transparent 70%);
@@ -192,7 +193,8 @@ button { font-family: inherit; cursor: pointer; }
   flex: 0 0 140px; border-radius: var(--r-sm); border: 1px solid var(--line); background: var(--card);
   overflow: hidden;
 }
-.deal-art { height: 66px; display: flex; align-items: center; justify-content: center; font-size: 26px; }
+.deal-art { height: 80px; display: block; overflow: hidden; }
+.deal-img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .deal-body { padding: 8px 9px 10px; }
 .deal-name { font-size: 12px; font-weight: 900; line-height: 1.25; }
 .deal-price { font-size: 12.5px; font-weight: 900; color: var(--elec); margin-top: 3px; }
@@ -419,6 +421,8 @@ button { font-family: inherit; cursor: pointer; }
 .ussd-call { display: flex; align-items: center; justify-content: center; gap: 6px; }
 .done-h { display: flex; align-items: center; gap: 7px; }
 .prod-art svg { filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .45)); }
+.prod-img { width: 100%; height: 100%; object-fit: cover; border-radius: 15px; display: block; }
+.row-img { width: 34px; height: 34px; border-radius: 10px; object-fit: cover; display: block; }
 .row .ic svg, .pick svg { display: block; }
 
 .deal-bonus { font-size: 10px; font-weight: 900; color: #FFD37A; background: var(--amber-soft);

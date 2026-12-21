@@ -77,7 +77,7 @@
       a.innerHTML =
         '<div class="tile-art" style="' + artStyle(g.accent) + '">' +
         (g.badge ? '<span class="ribbon ' + (g.badge.indexOf('طلب') > -1 ? 'hot' : 'green') + '">' + g.badge + '</span>' : '') +
-        '<span class="tile-ic">' + S.icon(S.ICONS[g.id] || 'ball', 46, g.accent) + '</span></div>' +
+        '<img class="tile-img" src="' + (g.art || '') + '" alt="' + g.name + '" width="256" height="256" loading="lazy" decoding="async" /></div>' +
         '<div class="tile-body"><div class="tile-name">' + g.name + '</div>' +
         '<div class="tile-sub">' + g.en + '</div>' +
         '<div class="tile-from">من ' + S.money(minPrice(g)) + '</div></div>';
@@ -108,7 +108,7 @@
       a.className = 'deal';
       a.href = 'game.html?g=' + game.id + '&p=' + pkg.id;
       a.innerHTML =
-        '<div class="deal-art" style="' + artStyle(game.accent) + '">' + S.icon(S.ICONS[game.id] || 'ball', 26, game.accent) + '</div>' +
+        '<div class="deal-art"><img class="deal-img" src="' + (game.art || '') + '" alt="' + game.name + '" width="256" height="256" loading="lazy" decoding="async" /></div>' +
         '<div class="deal-body"><div class="deal-name">' + name + '</div>' +
         '<div class="tile-sub">' + game.name + '</div>' +
         '<div class="deal-price">' + S.money(pkg.price) + '</div>' +
@@ -125,7 +125,7 @@
       var a = document.createElement('a');
       a.className = 'row';
       a.href = 'game.html?g=growth';
-      a.innerHTML = '<span class="ic" style="color:#FFB020">' + S.icon('gem', 20) + '</span><div class="grow"><b>حزم الازدهار والجواهر</b>' +
+      a.innerHTML = '<span class="ic"><img class="row-img" src="' + (growth.art || '') + '" alt="حزم الازدهار والجواهر" width="256" height="256" loading="lazy" decoding="async" /></span><div class="grow"><b>حزم الازدهار والجواهر</b>' +
         '<div class="tile-sub">حزم QR وجواهر ببجي</div></div>' +
         '<span class="val">من ' + S.money(minPrice(growth)) + '</span>';
       box.appendChild(a);
@@ -133,7 +133,7 @@
     var b = document.createElement('a');
     b.className = 'row';
     b.href = 'sell.html';
-    b.innerHTML = '<span class="ic" style="color:#F97316">' + S.icon('coins', 20) + '</span><div class="grow"><b>بيع شعبية وجحفلة</b>' +
+    b.innerHTML = '<span class="ic"><img class="row-img" src="assets/art/sell.webp" alt="بيع شعبية وجحفلة" width="256" height="256" loading="lazy" decoding="async" /></span><div class="grow"><b>بيع شعبية وجحفلة</b>' +
       '<div class="tile-sub">ليفل فوق 45 — كاش أو شدات UC</div></div><span class="val">بيع الآن</span>';
     box.appendChild(b);
   }

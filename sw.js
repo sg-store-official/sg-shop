@@ -1,10 +1,12 @@
 /* SG STORE shop — service worker for /sg-shop/ only.
    Scope is /sg-shop/, so it never touches the main site at the domain root. */
-const CACHE = 'sg-shop-v1';
+const CACHE = 'sg-shop-v2';
 const SHELL = [
   './', './index.html', './game.html', './sell.html',
   './assets/site.css', './assets/catalog.js', './assets/order.js',
   './assets/home.js', './assets/product.js', './assets/sell.js',
+  './assets/art/pubg.webp', './assets/art/freefire.webp', './assets/art/fifa.webp',
+  './assets/art/pes.webp', './assets/art/growth.webp', './assets/art/sell.webp',
   './fonts/cairo-arabic.woff2', './icons/icon-192.png', './manifest.webmanifest'
 ];
 

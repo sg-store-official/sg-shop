@@ -10,7 +10,7 @@
 
   /* ---------- header ---------- */
   document.title = 'SG STORE | ' + game.name;
-  $('prodArt').innerHTML = S.icon(S.ICONS[game.id] || 'ball', 30, game.accent);
+  $('prodArt').innerHTML = '<img class="prod-img" src="' + (game.art || '') + '" alt="' + game.name + '" width="256" height="256" decoding="async" />';
   $('prodArt').style.background = 'linear-gradient(145deg,' + game.accent + '38,#0E1220 70%)';
   $('prodTitle').textContent = game.name;
   $('prodMeta').textContent = game.en + ' • ' + game.tagline;
