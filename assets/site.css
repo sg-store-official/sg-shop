@@ -89,6 +89,19 @@ button { font-family: inherit; cursor: pointer; }
 }
 .icon-btn.wa { border-color: rgba(34, 197, 94, .4); background: var(--green-soft); color: #6EE7A0; }
 .icon-btn svg { width: 16px; height: 16px; fill: currentColor; flex: 0 0 auto; }
+.inq-stack { display: flex; flex-direction: column; gap: 4px; width: 128px; flex: 0 0 auto; }
+.inq-label {
+  height: 30px; border-radius: 12px; display: flex; align-items: center; justify-content: center; gap: 6px;
+  background: linear-gradient(150deg, #19A34A, #0E7A37); color: #fff; font-weight: 900; font-size: 12px;
+  box-shadow: 0 6px 16px rgba(25, 163, 74, .22);
+}
+.inq-label svg { width: 14px; height: 14px; fill: currentColor; flex: 0 0 auto; }
+.inq-line {
+  height: 25px; border-radius: 9px; display: flex; align-items: center; justify-content: center;
+  font-weight: 900; font-size: 10.5px; text-decoration: none; border: 1px solid var(--line2);
+}
+.inq-line.wa { background: var(--green-soft); color: #6EE7A0; border-color: rgba(34, 197, 94, .4); }
+.inq-line.tg { background: var(--elec-soft); color: var(--elec); border-color: rgba(0, 212, 255, .35); }
 .back-btn {
   width: 38px; height: 38px; border-radius: 12px; border: 1px solid var(--line2);
   background: rgba(255, 255, 255, .04); color: var(--ink);
